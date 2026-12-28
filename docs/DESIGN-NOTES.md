@@ -1,3 +1,9 @@
+> **Historical note.** This is the original early-stage design log (status 2026-11-21) kept for
+> reference on the translation model, relocations, JNI and encrypted/protected functions. Some
+> file names it mentions (for example `tools/patch_image.py` or `tests/`) are not part of this
+> snapshot, and progress described as "next steps" has since been implemented — see the root
+> README and RELEASE-NOTES for the current state.
+
 # WZM Recomp — static recompilation of Warzone Mobile 3.10 (Lab build) to native PC code
 
 Same model as Savage Wind / NX2navi: this project contains **no game code or data**.
