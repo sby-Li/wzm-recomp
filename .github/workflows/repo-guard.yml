@@ -63,7 +63,10 @@ jobs:
           python-version: '3.12'
       - name: Python syntax check
         run: python -m py_compile $(git ls-files '*.py')
-      - name: Embedded Lua headers are reproducible
+      - name: Embedded Lua sources generate the headers
         run: |
           python tools/gen_lab_lua.py
-          git diff --exit-code -- runtime/lab_default_lua.h runtime/wzm_gfx_lua.h runtime/wzm_surv_lua.h runtime/wzm_zr_lua.h
+          test -s runtime/lab_default_lua.h
+          test -s runtime/wzm_gfx_lua.h
+          git status --porcelain --untracked-files=no
+          test -z "$(git status --porcelain --untracked-files=no)"
