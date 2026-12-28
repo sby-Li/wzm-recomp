@@ -135,8 +135,10 @@ docs/                    architecture, building, performance, compliance notes
   <https://github.com/Warzone-Mobile-Recompiled/wzm-releases>. This fork started from the
   **WZM-RC62** release, its current source tree matches upstream **WZM-RC66**, and it is
   adapted with **OpenAI Codex**.
-- **This fork (sby-Li)**: Simplified Chinese documentation, Arknights-inspired UI restyle for
-  the launcher and in-game menus, repository cleanup and release packaging.
+- **This fork (sby-Li)**: maintainer — Simplified Chinese documentation, Arknights-inspired UI
+  restyle for the launcher and in-game menus, repository cleanup and release packaging.
+- **OpenAI Codex**: AI coding collaborator — adaptation, Chinese documentation, repository
+  cleanup and release engineering.
 - Bundled third-party components: see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 - Full bilingual credit statement: [docs/CREDITS.md](docs/CREDITS.md).
 

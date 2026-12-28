@@ -14,8 +14,12 @@
 
 - **Maintainer**: sby-Li — <https://github.com/sby-Li>
 - **Repository**: <https://github.com/sby-Li/wzm-recomp>
-- **How it was adapted**: the upstream WZM-RC62 source tree was adapted with **OpenAI Codex**
-  (code assistant) into this repository.
+- **How it was adapted**: the upstream WZM-RC62 source tree (now tracking WZM-RC66) was adapted
+  with **OpenAI Codex** (AI coding collaborator) into this repository.
+- **Contributors / 贡献者**:
+  - **sby-Li** — fork maintainer / 改编版维护者
+  - **DevCatLink (Takeru)** — upstream author / 上游作者
+  - **OpenAI Codex** — AI coding collaborator: adaptation, Chinese docs, repo cleanup / AI 协作
 - **What was changed**:
   - Launcher and in-game interface restyled in an **Arknights-style (明日方舟风格)** visual
     language — dark tactical panels, restrained orange/teal accents, condensed typography and
