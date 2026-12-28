@@ -72,3 +72,9 @@ tests/tmp/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# generated at build time from recomp_lab/*.lua (tools/gen_lab_lua.py)
+runtime/lab_default_lua.h
+runtime/wzm_gfx_lua.h
+runtime/wzm_surv_lua.h
+runtime/wzm_zr_lua.h
