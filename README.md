@@ -38,6 +38,18 @@ full change history and [docs/](docs) for details.
 
 ---
 
+## Screenshots
+
+![UI preview](docs/media/preview.gif)
+
+| Launcher (black/yellow tactical) | WZM Operations Hub (main menu) |
+|---|---|
+| ![Launcher](docs/media/01-launcher.jpg) | ![Main menu](docs/media/02-main-menu.jpg) |
+| **PC Settings (F10)** | **In-game settings** |
+| ![PC settings](docs/media/03-pc-settings.jpg) | ![In-game settings](docs/media/04-game-settings.jpg) |
+
+> Captured from this fork (WZM-RC66) running for real; UI restyled after Arknights.
+
 ## Highlights (RC66)
 
 - **Install from your own copy**: the launcher extracts the libraries from your `.apks`,

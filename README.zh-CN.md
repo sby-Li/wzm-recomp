@@ -18,6 +18,18 @@
 > 这里不分发任何游戏文件。你需要自己一套 Warzone Mobile 3.10 Lab 模组（`.apks`）。
 > PC 版是基于你的电脑上的它构建的。游戏内容是从游戏自有服务器下载的。与动视无任何关联。
 
+## 效果展示
+
+![界面预览](docs/media/preview.gif)
+
+| 启动器（黑黄战术风） | WZM 作战终端（主菜单） |
+|---|---|
+| ![启动器](docs/media/01-launcher.jpg) | ![WZM 作战终端](docs/media/02-main-menu.jpg) |
+| **电脑设置（F10）** | **游戏内设置** |
+| ![电脑设置](docs/media/03-pc-settings.jpg) | ![游戏内设置](docs/media/04-game-settings.jpg) |
+
+> 截图均来自本改编版（WZM-RC66）实际运行画面；界面为明日方舟风格。
+
 ## PC（Windows）
 
 ### 你需要
@@ -38,6 +50,9 @@
 4. 点击「开始游戏（Play）」。
 
 游戏内按 **F10** 打开 PC 设置（图形、鼠标、按键、手柄）。
+
+> 每一步的截图、键位表与常见问题（中文输入法、DEV ERROR 10486、硬盘占用等）见
+> **[docs/INSTALL.zh-CN.md](docs/INSTALL.zh-CN.md) 图文安装教程**。
 
 ### 关于更新与升级
 
