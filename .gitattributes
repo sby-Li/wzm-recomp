@@ -1,0 +1,23 @@
+# Normalise line endings for source and docs
+* text=auto eol=lf
+
+*.c     text eol=lf
+*.h     text eol=lf
+*.inc   text eol=lf
+*.py    text eol=lf
+*.lua   text eol=lf
+*.md    text eol=lf
+*.txt   text eol=lf
+*.yml   text eol=lf
+
+# Binary (should never be committed; kept explicit for safety)
+*.png   binary
+*.jpg   binary
+*.ico   binary
+*.exe   binary
+*.dll   binary
+*.so    binary
+*.zip   binary
+*.profdata binary
+*.profraw  binary
+*.o     binary
