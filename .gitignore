@@ -78,3 +78,14 @@ runtime/lab_default_lua.h
 runtime/wzm_gfx_lua.h
 runtime/wzm_surv_lua.h
 runtime/wzm_zr_lua.h
+
+# binary/derived assets deliberately not in the public repo (release package only)
+*.rgba
+*.spv
+runtime/menu_bg/menu_bg.rgba
+runtime/ffx_sdk/signedbin/
+WZM Launcher.exe
+runtime/winter/
+*.xsub
+*.xpak
+*.wsn
