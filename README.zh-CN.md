@@ -6,7 +6,7 @@
 >
 > 本仓库是 **Warzone Mobile Recompiled** 的**改编版（fork）**，最初基于 **WZM-RC62**、当前代码树已与上游最新的 **WZM-RC66** 同步，
 > 原作者为 **DevCatLink** / [Warzone-Mobile-Recompiled](https://github.com/Warzone-Mobile-Recompiled)
-> 组织（上游发布页：[WZM-RC62](https://github.com/Warzone-Mobile-Recompiled/wzm-releases/releases/tag/WZM-RC62)）。
+> 组织（上游发布页：[WZM-RC62](https://github.com/Warzone-Mobile-Recompiled/wzm-releases/releases/tag/WZM-RC62)，最新 [WZM-RC66](https://github.com/Warzone-Mobile-Recompiled/wzm-releases/releases/tag/WZM-RC66)）。
 >
 > - **改编方式**：使用 **OpenAI Codex** 在上游源码基础上完成改编与维护（从 RC62 起步，现为 RC66 同源）。
 > - **界面改动**：启动器与游戏内界面已重做为 **明日方舟（Arknights）风格**——深色战术面板、
@@ -126,8 +126,8 @@ issue 或 PR 中附带游戏二进制或生成的代码。
 
 - **上游项目**：*Warzone Mobile Recompiled* —— 作者 **DevCatLink** 及贡献者
   （<https://github.com/Warzone-Mobile-Recompiled>，发布页
-  <https://github.com/Warzone-Mobile-Recompiled/wzm-releases>）。本仓库基于 **WZM-RC62**
-  版本并用 **OpenAI Codex** 改编。
+  <https://github.com/Warzone-Mobile-Recompiled/wzm-releases>）。本仓库最初基于 **WZM-RC62**
+  版本、当前源码树与上游 **WZM-RC66** 同步，并用 **OpenAI Codex** 改编。
 - **本改编版（sby-Li）**：简体中文文档、明日方舟风格界面重做、仓库整理与发布打包。
 - 内置第三方组件见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 - 完整中英文署名与来源说明：[docs/CREDITS.md](docs/CREDITS.md)。
