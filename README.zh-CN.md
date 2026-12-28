@@ -53,6 +53,13 @@
 > 代码并比较结果（数十亿次断言，0 失败）。这些测试不在此源码快照内；验证思路见
 > [docs/DESIGN-NOTES.md](docs/DESIGN-NOTES.md)。
 
+## 下载（干净工具包）
+
+不想自己从源码构建？在 [Releases](https://github.com/sby-Li/wzm-recomp/releases/tag/WZM-RC66-cn-ark)
+下载 **`WZM-RC66-CN-ARK-Clean-Toolkit.zip`**（约 49 MB）——源码快照 + `WZM Launcher.exe` + AMD 官方
+签名运行库 DLL。它**不包含**任何游戏文件或游戏衍生数据（无 `wzm.exe`、无 APK、无 PGO 画像、无冬季
+地图转换数据、无游戏菜单背景截图）；游戏本体由启动器用**你自己的** `.apks` 在本机编译生成。
+
 ## 快速开始
 
 ```text

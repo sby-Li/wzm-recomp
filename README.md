@@ -57,6 +57,15 @@ full change history and [docs/](docs) for details.
 > 0 failures). They are not part of this snapshot; see `docs/DESIGN-NOTES.md` for a
 > summary of the verification approach.
 
+## Download (clean toolkit package)
+
+Prefer not to build from source? Grab the ready-to-run **clean toolkit package** from
+[Releases](https://github.com/sby-Li/wzm-recomp/releases/tag/WZM-RC66-cn-ark):
+`WZM-RC66-CN-ARK-Clean-Toolkit.zip` (~49 MB) — source snapshot, `WZM Launcher.exe` and AMD's
+signed FidelityFX runtime DLLs. It contains **no game files or game-derived data** (no
+`wzm.exe`, no APK, no PGO profile, no converted map data, no game menu screenshot); the
+launcher builds the game locally from your own `.apks`.
+
 ## Quick start
 
 ```text
