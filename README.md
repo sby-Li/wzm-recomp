@@ -1,5 +1,24 @@
 # WZM Recomp
 
+**English** | [简体中文](README.zh-CN.md)
+
+> ## Attribution / fork notice
+>
+> This repository is an **adapted fork** of **Warzone Mobile Recompiled** — specifically
+> its **WZM-RC62** release — by **DevCatLink** / the
+> [Warzone-Mobile-Recompiled](https://github.com/Warzone-Mobile-Recompiled) organisation
+> (upstream releases: [WZM-RC62](https://github.com/Warzone-Mobile-Recompiled/wzm-releases/releases/tag/WZM-RC62)).
+>
+> - **Adapted with OpenAI Codex**: the fork was created and is maintained from the upstream
+>   RC62 source using Codex.
+> - **UI restyled**: the launcher and in-game interface have been redesigned in an
+>   **Arknights-style (明日方舟风格)** look — dark tactical panels, restrained accent
+>   colours, condensed typography and angular geometry.
+> - This is **not** the upstream project and is not endorsed by or affiliated with its
+>   author or Activision. All credit for the original work belongs to **DevCatLink**;
+>   code in this fork keeps the upstream authorship and credits in mind. If the upstream
+>   author prefers different attribution, a rename or a takedown, we will comply promptly.
+
 Static recompilation of **Call of Duty: Warzone Mobile 3.10** (the "Lab" / `wzm310x` build)
 from AArch64 Android to native x86-64 PC code.
 
@@ -98,6 +117,17 @@ docs/                    architecture, building, performance, compliance notes
 - You must own a legitimate copy of the game. This project ships no game files, no keys
   and no decryption/dumping tools. Do not open issues asking for APKs, `libgame.so` or
   dumps. See [docs/COMPLIANCE.md](docs/COMPLIANCE.md).
+
+## Credits
+
+- **Upstream project**: *Warzone Mobile Recompiled* by **DevCatLink** and contributors —
+  <https://github.com/Warzone-Mobile-Recompiled>, releases in
+  <https://github.com/Warzone-Mobile-Recompiled/wzm-releases>. This fork is based on the
+  **WZM-RC62** release and adapted with **OpenAI Codex**.
+- **This fork (sby-Li)**: Simplified Chinese documentation, Arknights-inspired UI restyle for
+  the launcher and in-game menus, repository cleanup and release packaging.
+- Bundled third-party components: see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+- Full bilingual credit statement: [docs/CREDITS.md](docs/CREDITS.md).
 
 ## Contributing
 
