@@ -4,11 +4,11 @@
 
 > ## 来源说明 / 改编声明
 >
-> 本仓库是 **Warzone Mobile Recompiled** 的**改编版（fork）**，基于其 **WZM-RC62** 版本，
+> 本仓库是 **Warzone Mobile Recompiled** 的**改编版（fork）**，最初基于 **WZM-RC62**、当前代码树已与上游最新的 **WZM-RC66** 同步，
 > 原作者为 **DevCatLink** / [Warzone-Mobile-Recompiled](https://github.com/Warzone-Mobile-Recompiled)
 > 组织（上游发布页：[WZM-RC62](https://github.com/Warzone-Mobile-Recompiled/wzm-releases/releases/tag/WZM-RC62)）。
 >
-> - **改编方式**：使用 **OpenAI Codex** 在上游 RC62 源码基础上完成改编与维护。
+> - **改编方式**：使用 **OpenAI Codex** 在上游源码基础上完成改编与维护（从 RC62 起步，现为 RC66 同源）。
 > - **界面改动**：启动器与游戏内界面已重做为 **明日方舟（Arknights）风格**——深色战术面板、
 >   克制的点缀色、窄体字与硬朗几何排版。
 > - 本仓库**不是**上游官方项目，与原作者及 Activision 均无关联或背书关系。原项目的全部

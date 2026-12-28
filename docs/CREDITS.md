@@ -5,8 +5,9 @@
 - **Name**: Warzone Mobile Recompiled (WZM PC port / Lab mod)
 - **Author**: DevCatLink — <https://github.com/DevCatLink>
 - **Organisation**: <https://github.com/Warzone-Mobile-Recompiled>
-- **Release used as the base**: **WZM-RC62** —
-  <https://github.com/Warzone-Mobile-Recompiled/wzm-releases/releases/tag/WZM-RC62>
+- **Release used as the base**: started from **WZM-RC62**; the current source tree matches
+  upstream **WZM-RC66** — <https://github.com/Warzone-Mobile-Recompiled/wzm-releases/releases/tag/WZM-RC66>
+  (earlier: <https://github.com/Warzone-Mobile-Recompiled/wzm-releases/releases/tag/WZM-RC62>)
 - **Release downloads**: <https://github.com/Warzone-Mobile-Recompiled/wzm-releases/releases>
 
 ## This fork / 本改编版

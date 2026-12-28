@@ -5,12 +5,13 @@
 > ## Attribution / fork notice
 >
 > This repository is an **adapted fork** of **Warzone Mobile Recompiled** — specifically
-> its **WZM-RC62** release — by **DevCatLink** / the
+> started from its **WZM-RC62** release and now tracking **WZM-RC66** — by **DevCatLink** / the
 > [Warzone-Mobile-Recompiled](https://github.com/Warzone-Mobile-Recompiled) organisation
-> (upstream releases: [WZM-RC62](https://github.com/Warzone-Mobile-Recompiled/wzm-releases/releases/tag/WZM-RC62)).
+> (upstream releases: [WZM-RC62](https://github.com/Warzone-Mobile-Recompiled/wzm-releases/releases/tag/WZM-RC62),
+> latest [WZM-RC66](https://github.com/Warzone-Mobile-Recompiled/wzm-releases/releases/tag/WZM-RC66)).
 >
-> - **Adapted with OpenAI Codex**: the fork was created and is maintained from the upstream
->   RC62 source using Codex.
+> - **Adapted with OpenAI Codex**: the fork started from the upstream RC62 source and the
+>   current tree already tracks upstream **WZM-RC66**; it is maintained using Codex.
 > - **UI restyled**: the launcher and in-game interface have been redesigned in an
 >   **Arknights-style (明日方舟风格)** look — dark tactical panels, restrained accent
 >   colours, condensed typography and angular geometry.
@@ -131,8 +132,9 @@ docs/                    architecture, building, performance, compliance notes
 
 - **Upstream project**: *Warzone Mobile Recompiled* by **DevCatLink** and contributors —
   <https://github.com/Warzone-Mobile-Recompiled>, releases in
-  <https://github.com/Warzone-Mobile-Recompiled/wzm-releases>. This fork is based on the
-  **WZM-RC62** release and adapted with **OpenAI Codex**.
+  <https://github.com/Warzone-Mobile-Recompiled/wzm-releases>. This fork started from the
+  **WZM-RC62** release, its current source tree matches upstream **WZM-RC66**, and it is
+  adapted with **OpenAI Codex**.
 - **This fork (sby-Li)**: Simplified Chinese documentation, Arknights-inspired UI restyle for
   the launcher and in-game menus, repository cleanup and release packaging.
 - Bundled third-party components: see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
